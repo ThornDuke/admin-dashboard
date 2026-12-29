@@ -8,8 +8,8 @@
 
 ## [Step 2: Layout](#step-2-layout)
 
-- [ ] Start by writing out the HTML elements for the sidebar, header and main-content containers.
-- [ ] In your CSS file, apply Grid properties until you have this basic layout built.
+- [x] Start by writing out the HTML elements for the sidebar, header and main-content containers.
+- [x] In your CSS file, apply Grid properties until you have this basic layout built.
 
 ## [Step 3: Nesting](#step-3-nesting)
 
