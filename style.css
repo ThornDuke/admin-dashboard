@@ -5,3 +5,42 @@ Fonts:
 - text: Montserrat
 - logo: 'Titan One'
 */
+
+* {
+  --color-base: #ff8100;
+  --color-sidebar: #9d4f00;
+  --color-header: #00541a;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family:
+    Montserrat, 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif, system-ui;
+  font-size: 18px;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.container {
+  display: grid;
+  width: 100vw;
+  height: 100vh;
+  grid-template-columns: 1fr 4fr;
+  grid-template-rows: 1fr 4fr;
+}
+
+.sidebar {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+  background-color: var(--color-sidebar);
+}
+
+.header {
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
+  background-color: var(--color-header);
+}
