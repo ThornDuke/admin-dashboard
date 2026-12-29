@@ -11,3 +11,7 @@ Il tuo compito è:
 2. suggerisci la breve presentazione per l'header;
 
 3. suggersisci il testo per alcune delle schede dei libri (titolo e argomento).
+
+---
+
+_Oscure Cartografie_ seleziona, autentica e spedisce volumi rari recuperati da librerie antiquarie situate in lontane galassie. Dalle pergamene incise a campi magnetici ai codici rilegati in plasma di elio primordiale: ogni copia conserva i timbri e le note dei suoi antichi lettori.

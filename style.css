@@ -13,6 +13,9 @@ Fonts:
   --color-sidebar-text-highlighted: #fff4ea;
   --color-sidebar-logo-text: #f5d0ab;
   --color-header: #00541a;
+  --color-header-text: #ffcb97;
+  --color-header-button: #94bdc7;
+  --color-header-button-text: #4a5a93;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -35,6 +38,8 @@ body {
   grid-template-columns: 250px 1fr;
   grid-template-rows: 1fr 4fr;
 }
+
+/* sidebar */
 
 .sidebar {
   grid-column: 1 / 2;
@@ -97,10 +102,106 @@ li a:hover {
   color: inherit;
 }
 
-/* */
+/* header */
 
 .header {
   grid-column: 2 / 3;
   grid-row: 1 / 2;
   background-color: var(--color-header);
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(min-content);
+  box-shadow: 0px 5px 5px -4px rgba(0, 0, 0, 0.75);
+}
+
+.header div {
+  color: var(--color-header-text);
+}
+
+.presentation {
+  display: grid;
+  grid-template-columns: 1fr min-content;
+  align-items: center;
+}
+
+.presentation p {
+  grid-column: 1 / 2;
+  padding: 15px;
+}
+
+.presentation .img-container {
+  grid-column: 2 / 3;
+  width: 150px;
+  margin-right: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+}
+
+.img-container svg {
+  max-width: none;
+  max-height: none;
+  width: 200px;
+  height: auto;
+}
+
+.search-bar {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  padding: 15px;
+}
+
+.search-logo svg {
+  width: 40px;
+  height: auto;
+}
+
+.user-input {
+  grid-column: 1 / 2;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  color: var(--color-header-text);
+}
+
+.search-input {
+  flex: 1 1 0;
+}
+
+.search-input form {
+  width: 100%;
+}
+
+.search-input input {
+  height: 40px;
+  width: 100%;
+  min-width: 300px;
+  border-radius: 20px;
+  padding: 0 10px;
+  font-size: 1rem;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.buttons div {
+  display: flex;
+  padding: 15px;
+  justify-content: center;
+  align-items: center;
+}
+
+.buttons button {
+  width: 100%;
+  height: 40px;
+  min-width: 90px;
+  background-color: var(--color-header-button);
+  color: var(--color-header-button-text);
+  font-weight: bold;
+  border-radius: 30px;
 }
