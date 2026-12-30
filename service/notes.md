@@ -47,3 +47,28 @@ _Oscure Cartografie_ seleziona, autentica e spedisce volumi rari recuperati da l
 Preview
 Book
 Share
+
+---
+
+Ecco tre annunci brevi per la bacheca di **Dark Cartographies**:
+
+- **New Andromeda Shipment**
+  Twelve rare volumes, recovered from an orbital library undergoing decommissioning, have just arrived.
+- **Restoration in Progress**
+  Our laboratories are currently stabilizing parchment scrolls inscribed using magnetic fields—originating from the M104 sector.
+- **Autumn Auction Now Open**
+  Bidding is now open for three previously unknown codices focused on navigation between globular clusters.
+
+---
+
+- Vaelen Korr — @vaelen_m31 (Andromeda)
+  - Avatar (prompt JPG): disegno minimalista a linee bianche su sfondo scuro #111827, busto stilizzato di un archivista con occhiali circolari, composizione centrata con ampio margine.
+
+- Soraia Vane — @vane_sol (Sistema Solare, Orbita di Europa)
+  - Avatar (prompt JPG): disegno minimalista a linee bianche su sfondo #0f172a, profilo di una viaggiatrice con cappuccio e un piccolo astrolabio, centrato.
+
+- Thar’Nok — @tharnok_ngc (NGC 1300)
+  - Avatar (prompt JPG): disegno minimalista a linee bianche su sfondo #18181b, volto geometrico simmetrico con tre sensori frontali, stile icona.
+
+- Mira Halcyon — @mira_sombrero (Ammasso del Sombrero, M104)
+  - Avatar (prompt JPG): disegno minimalista a linee bianche su sfondo #1e1b4b, silhouette stilizzata con cappello a tesa larga e una stella a quattro punte, centrata.

@@ -19,6 +19,7 @@ Fonts:
   --color-header-button-text: #4a5a93;
   --color-maincontent: #8eb8c4;
   --color-maincontent-text: #0f4757;
+  --color-card: whitesmoke;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -128,6 +129,10 @@ li a:hover {
   align-items: center;
 }
 
+.presentation .brand {
+  font-size: 1.25rem;
+}
+
 .presentation p {
   grid-column: 1 / 2;
   padding: 15px;
@@ -224,12 +229,18 @@ li a:hover {
 .main-content {
   display: grid;
   width: 100%;
-  grid-template-columns: 4fr 1fr;
+  grid-template-columns: 5fr 2fr;
   padding: 15px;
   overflow-y: auto;
 }
 
-.books > .title {
+/* .books {
+  border: 1px solid white;
+} */
+
+.books > .title,
+.news > .title,
+.friends > .title {
   font-weight: bold;
   font-size: 1.5rem;
   color: var(--color-maincontent-text);
@@ -249,7 +260,7 @@ li a:hover {
   border-radius: 10px;
   padding: 15px;
   padding-left: 25px;
-  background-color: whitesmoke;
+  background-color: var(--color-card);
   background-image: linear-gradient(
     to right,
     #ff8100,
@@ -315,4 +326,79 @@ li a:hover {
 .actions > .share {
   mask-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTE4IDE2LjA4QzE3LjI0IDE2LjA4IDE2LjU2IDE2LjM4IDE2LjA0IDE2Ljg1TDguOTEgMTIuN0M4Ljk2IDEyLjQ3IDkgMTIuMjQgOSAxMlM4Ljk2IDExLjUzIDguOTEgMTEuM0wxNS45NiA3LjE5QzE2LjUgNy42OSAxNy4yMSA4IDE4IDhDMTkuNjYgOCAyMSA2LjY2IDIxIDVTMTkuNjYgMiAxOCAyIDE1IDMuMzQgMTUgNUMxNSA1LjI0IDE1LjA0IDUuNDcgMTUuMDkgNS43TDguMDQgOS44MUM3LjUgOS4zMSA2Ljc5IDkgNiA5QzQuMzQgOSAzIDEwLjM0IDMgMTJTNC4zNCAxNSA2IDE1QzYuNzkgMTUgNy41IDE0LjY5IDguMDQgMTQuMTlMMTUuMTYgMTguMzRDMTUuMTEgMTguNTUgMTUuMDggMTguNzcgMTUuMDggMTlDMTUuMDggMjAuNjEgMTYuMzkgMjEuOTEgMTggMjEuOTFTMjAuOTIgMjAuNjEgMjAuOTIgMTlDMjAuOTIgMTcuMzkgMTkuNjEgMTYuMDggMTggMTYuMDhNMTggNEMxOC41NSA0IDE5IDQuNDUgMTkgNVMxOC41NSA2IDE4IDYgMTcgNS41NSAxNyA1IDE3LjQ1IDQgMTggNE02IDEzQzUuNDUgMTMgNSAxMi41NSA1IDEyUzUuNDUgMTEgNiAxMSA3IDExLjQ1IDcgMTIgNi41NSAxMyA2IDEzTTE4IDIwQzE3LjQ1IDIwIDE3IDE5LjU1IDE3IDE5UzE3LjQ1IDE4IDE4IDE4IDE5IDE4LjQ1IDE5IDE5IDE4LjU1IDIwIDE4IDIwWiIgLz48L3N2Zz4=');
   -webkit-mask-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTE4IDE2LjA4QzE3LjI0IDE2LjA4IDE2LjU2IDE2LjM4IDE2LjA0IDE2Ljg1TDguOTEgMTIuN0M4Ljk2IDEyLjQ3IDkgMTIuMjQgOSAxMlM4Ljk2IDExLjUzIDguOTEgMTEuM0wxNS45NiA3LjE5QzE2LjUgNy42OSAxNy4yMSA4IDE4IDhDMTkuNjYgOCAyMSA2LjY2IDIxIDVTMTkuNjYgMiAxOCAyIDE1IDMuMzQgMTUgNUMxNSA1LjI0IDE1LjA0IDUuNDcgMTUuMDkgNS43TDguMDQgOS44MUM3LjUgOS4zMSA2Ljc5IDkgNiA5QzQuMzQgOSAzIDEwLjM0IDMgMTJTNC4zNCAxNSA2IDE1QzYuNzkgMTUgNy41IDE0LjY5IDguMDQgMTQuMTlMMTUuMTYgMTguMzRDMTUuMTEgMTguNTUgMTUuMDggMTguNzcgMTUuMDggMTlDMTUuMDggMjAuNjEgMTYuMzkgMjEuOTEgMTggMjEuOTFTMjAuOTIgMjAuNjEgMjAuOTIgMTlDMjAuOTIgMTcuMzkgMTkuNjEgMTYuMDggMTggMTYuMDhNMTggNEMxOC41NSA0IDE5IDQuNDUgMTkgNVMxOC41NSA2IDE4IDYgMTcgNS41NSAxNyA1IDE3LjQ1IDQgMTggNE02IDEzQzUuNDUgMTMgNSAxMi41NSA1IDEyUzUuNDUgMTEgNiAxMSA3IDExLjQ1IDcgMTIgNi41NSAxMyA2IDEzTTE4IDIwQzE3LjQ1IDIwIDE3IDE5LjU1IDE3IDE5UzE3LjQ1IDE4IDE4IDE4IDE5IDE4LjQ1IDE5IDE5IDE4LjU1IDIwIDE4IDIwWiIgLz48L3N2Zz4=');
+}
+
+.announcements {
+  height: 100%;
+}
+
+.announcements-container,
+.friends-container {
+  border-radius: 10px;
+  padding: 30px 40px;
+  background-color: var(--color-card);
+  box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.2);
+}
+
+.announcements-container > ul,
+.friends-container > ul {
+  list-style-type: none;
+}
+
+.announcements-container > ul li {
+  border-bottom: 1px solid #aaa;
+  padding: 15px 0;
+}
+
+.announcements-container > ul li:last-child {
+  border-bottom: transparent;
+}
+
+.announcements-container .news-title {
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.announcements-container .news-synopsis {
+  font-size: 0.66rem;
+}
+
+.friends {
+  margin-top: 40px;
+}
+
+.friends-container > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.friends-container > ul li {
+  display: grid;
+  grid-template-columns: min-content 1fr;
+  gap: 15px;
+}
+
+li .avatar {
+  grid-column: 1 / 2;
+}
+
+li .friend-info {
+  grid-column: 2 / 3;
+}
+
+li .avatar img {
+  width: 50px;
+  height: auto;
+  border-radius: 50px;
+}
+
+li .username {
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+li .nickname {
+  font-size: 0.66rem;
 }
